@@ -111,21 +111,24 @@ export default function Home() {
 
         <section id="about" className="section">
           <div className="container split">
-            <h2 className="section-title">About Us</h2>
+            <h2 className="section-title">About Kinsmen Redi Mix</h2>
             <div className="lead-text">
               <p>
-                Kinsmen Redi Mix Ltd. is a mobile ready-mix concrete supplier built to bring
-                the plant to the project. Instead of hauling concrete hours from a fixed
-                yard, we set up where the work is.
+                Kinsmen Redi Mix Ltd. is a family owned ready mix concrete supplier based
+                in Calgary, Alberta. We are a ready mix concrete producer, mobile batcher
+                and deliverer to contractors, builders, developers and industrial
+                customers.
               </p>
               <p>
-                From Calgary to communities across Alberta, our goal is to be the
-                dependable concrete supplier for towns, contractors and industry that
-                have been underserved for too long.
+                Unlike conventional fixed-location plants, our mobile batching enables us
+                to set up concrete production on or near the project site. This
+                flexibility allows us to serve rural communities, remote sites, and large
+                developments where reliable concrete supply may be challenging.
               </p>
-              <p className="quote">
-                &ldquo;Good concrete starts with showing up. We bring the plant, the
-                people and the quality, wherever the job is.&rdquo;
+              <p>
+                With over 30 years of experience in Alberta&apos;s concrete construction
+                industry, our team understands that contractors require consistent
+                quality, reliable scheduling, and the right mix for each project.
               </p>
             </div>
           </div>
