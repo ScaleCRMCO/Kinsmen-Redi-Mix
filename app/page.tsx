@@ -92,9 +92,14 @@ export default function Home() {
           />
           <div className="hero-overlay" />
           <div className="container hero-content">
-            <h1>
-              Kinsmen Redi Mix: Mobile Ready-Mix Concrete Supply Across Alberta
-            </h1>
+            <div>
+              <h1>Mobile Ready-Mix Concrete Supplier in Alberta</h1>
+              <p className="hero-sub">
+                Reliable concrete supply for residential, commercial and industrial
+                projects. Based in Calgary, our mobile batching capabilities allow us to
+                produce and deliver concrete wherever your project takes us.
+              </p>
+            </div>
           </div>
           <div className="hero-tag">
             <span className="hero-tag-label">Mobile Batch Plant</span>
