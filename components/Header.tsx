@@ -26,10 +26,10 @@ export default function Header() {
   return (
     <header className={`header ${solid ? "header-solid" : ""}`}>
       <div className="header-inner">
-        <a href="/" aria-label="Kinsmen Redi-Mix home">
+        <a href="/" aria-label="Kinsmen Redi Mix home">
           <Image
             src={solid ? "/logo-dark.svg" : "/logo.svg"}
-            alt="Kinsmen Redi-Mix"
+            alt="Kinsmen Redi Mix"
             width={120}
             height={90}
             priority

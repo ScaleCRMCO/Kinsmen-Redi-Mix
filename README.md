@@ -1,6 +1,6 @@
-# Kinsmen Redi-Mix
+# Kinsmen Redi Mix
 
-Homepage for Kinsmen Redi-Mix (Next.js + TypeScript).
+Homepage for Kinsmen Redi Mix (Next.js + TypeScript).
 
 ```bash
 npm install

@@ -30,7 +30,7 @@ const fullService = [
 
 const whyKrm = [
   {
-    title: "Why Choose Kinsmen Redi-Mix",
+    title: "Why Choose Kinsmen Redi Mix",
     subtitle: "Concrete Supply You Can Count On",
     body: "We bring the plant, trucks and crew to your project, so you aren't waiting on a fixed yard hours away. Backed by more than 30 years in Alberta concrete, we know what a good pour needs and we show up ready to deliver it.",
   },
@@ -93,7 +93,7 @@ export default function Home() {
           <div className="hero-overlay" />
           <div className="container hero-content">
             <h1>
-              Kinsmen Redi-Mix: Mobile Ready-Mix Concrete Supply Across Alberta
+              Kinsmen Redi Mix: Mobile Ready-Mix Concrete Supply Across Alberta
             </h1>
           </div>
           <div className="hero-tag">
@@ -109,7 +109,7 @@ export default function Home() {
             <h2 className="section-title">About Us</h2>
             <div className="lead-text">
               <p>
-                Kinsmen Redi-Mix is a mobile ready-mix concrete supplier built to bring
+                Kinsmen Redi Mix Ltd. is a mobile ready-mix concrete supplier built to bring
                 the plant to the project. Instead of hauling concrete hours from a fixed
                 yard, we set up where the work is.
               </p>
@@ -176,7 +176,7 @@ export default function Home() {
           <div className="container">
             <h2 className="section-title">Full-Service Supply</h2>
             <p className="muted wide">
-              Kinsmen Redi-Mix doesn&apos;t just rent out a plant. We bring the plant,
+              Kinsmen Redi Mix doesn&apos;t just rent out a plant. We bring the plant,
               the trucks and a full crew, so you get a complete concrete supply operation
               on your project.
             </p>
@@ -199,7 +199,7 @@ export default function Home() {
             </h2>
             <p className="why-intro">
               Our crews have spent decades pouring concrete across Southern Alberta. That
-              experience on the receiving end of the truck is what Kinsmen Redi-Mix is
+              experience on the receiving end of the truck is what Kinsmen Redi Mix is
               built on.
             </p>
             <div className="why-grid">
@@ -273,7 +273,7 @@ export default function Home() {
             <div className="founder-photo">
               <Image
                 src="/terry-jensen.avif"
-                alt="Terry Jensen, founder of Kinsmen Redi-Mix and Kinsmen Consulting"
+                alt="Terry Jensen, founder of Kinsmen Redi Mix and Kinsmen Consulting"
                 fill
                 sizes="(max-width: 900px) 100vw, 480px"
                 className="founder-photo-img"
@@ -293,7 +293,7 @@ export default function Home() {
                 <p>
                   After founding Kinsmen Consulting, Terry saw first-hand how often
                   projects across Alberta are held back by concrete supply. Kinsmen
-                  Redi-Mix is the answer: a mobile plant, trucks and crews that bring
+                  Redi Mix is the answer: a mobile plant, trucks and crews that bring
                   reliable ready-mix to the job, wherever it is.
                 </p>
               </div>
@@ -322,12 +322,12 @@ export default function Home() {
               <h2 className="section-title">Two Companies, One Kinsmen Standard</h2>
               <div className="lead-text">
                 <p>
-                  Kinsmen Redi-Mix and our sister company, Kinsmen Consulting Ltd., work
+                  Kinsmen Redi Mix Ltd. and our sister company, Kinsmen Consulting Ltd., work
                   together to deliver complete concrete services for commercial and
                   residential projects.
                 </p>
                 <p className="quote">
-                  Kinsmen Redi-Mix supplies the concrete. Kinsmen Consulting places and
+                  Kinsmen Redi Mix supplies the concrete. Kinsmen Consulting places and
                   finishes it, from commercial foundations and industrial slabs to
                   driveways and backyard projects. One family, one point of contact, from
                   batch to finished pour.
@@ -337,7 +337,7 @@ export default function Home() {
             <ul className="rows family-rows">
               <li>
                 <a href="#contact">
-                  <span>Concrete Supply <small>Kinsmen Redi-Mix</small></span>
+                  <span>Concrete Supply <small>Kinsmen Redi Mix</small></span>
                   <Arrow />
                 </a>
               </li>
@@ -351,7 +351,7 @@ export default function Home() {
             <div className="community">
               <p className="eyebrow">Community &amp; Diversity</p>
               <p>
-                Kinsmen Redi-Mix and Kinsmen Consulting actively recruit First Nations
+                Kinsmen Redi Mix and Kinsmen Consulting actively recruit First Nations
                 people as part of our belief in a diverse workforce. We&apos;re proud to
                 employ members of{" "}
                 <a href="https://siksikanation.com/" target="_blank" rel="noopener noreferrer">
@@ -366,8 +366,8 @@ export default function Home() {
 
       <footer id="contact" className="footer">
         <div className="container">
-          <a href="/" aria-label="Kinsmen Redi-Mix home" className="footer-logo-link">
-            <Image src="/logo.svg" alt="Kinsmen Redi-Mix" width={160} height={120} className="footer-logo" />
+          <a href="/" aria-label="Kinsmen Redi Mix home" className="footer-logo-link">
+            <Image src="/logo.svg" alt="Kinsmen Redi Mix" width={160} height={120} className="footer-logo" />
           </a>
           <div className="footer-grid">
             <div>
@@ -394,7 +394,7 @@ export default function Home() {
               <a href={`mailto:${CONTACT_EMAIL}`} className="btn">Contact Us</a>
             </div>
           </div>
-          <p className="copyright">© {new Date().getFullYear()} Kinsmen Redi-Mix. All rights reserved.</p>
+          <p className="copyright">© {new Date().getFullYear()} Kinsmen Redi Mix Ltd. All rights reserved.</p>
         </div>
       </footer>
     </>
