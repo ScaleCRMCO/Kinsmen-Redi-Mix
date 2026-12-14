@@ -147,7 +147,7 @@ export default function Home() {
           <div className="container split">
             <div>
               <p className="eyebrow">Our Plant</p>
-              <h2 className="section-title">Böhringer B120 Mobile Batch Plant</h2>
+              <h2 className="section-title">Mobile Concrete Batching with the Böhringer B120</h2>
               <div className="plant-photo">
                 <Image
                   src="/plant-highway.webp"
@@ -160,13 +160,24 @@ export default function Home() {
             </div>
             <div className="lead-text plant-text">
               <p>
-                The B120 is a fully mobile concrete batch plant that travels by road and
-                sets up in about an hour, with no permanent foundations. It carries its
-                own cement silo and aggregate bins and batches concrete on site.
+                Our Böhringer B120 mobile concrete batch plant enables us to set up a
+                concrete production facility without the infrastructure that would
+                otherwise be required for a permanent batching plant.
               </p>
-              <p className="quote">
-                Fresh concrete, made where the job is. That means shorter haul times,
-                consistent quality and supply for remote sites that a fixed plant can&apos;t reach.
+              <p>
+                The plant is road transported and has on-site cement storage and aggregate
+                bins enabling us to produce ready mix concrete on site or very close to the
+                site.
+              </p>
+              <p>
+                Producing concrete closer to the project reduces transportation distance,
+                improves delivery schedule control, and enables supply to locations where
+                conventional ready-mix delivery is not feasible.
+              </p>
+              <p>
+                Our mobile batching operation is ideally suited to commercial
+                developments, infrastructure projects, industrial sites and remote
+                communities throughout Alberta.
               </p>
             </div>
           </div>
