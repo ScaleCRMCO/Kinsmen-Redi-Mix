@@ -33,7 +33,7 @@ h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 500; let
 }
 .header-solid { background: var(--white); color: var(--text); box-shadow: 0 1px 0 var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 96px; padding: 0 32px; }
-.header-logo { height: 92px; width: auto; }
+.header-logo { height: 52px; width: auto; }
 .header-nav { display: flex; gap: 44px; font-size: 1.1rem; }
 .header-nav a { opacity: 0.92; transition: opacity 0.2s, color 0.2s; }
 .header-nav a:hover { opacity: 1; color: var(--red); }
@@ -104,7 +104,7 @@ h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 500; let
 
 /* Footer */
 .footer { background: var(--black); color: var(--white); padding: 96px 0 40px; }
-.footer-logo { height: 110px; width: auto; }
+.footer-logo { height: 72px; width: auto; }
 .footer-grid {
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;
   border-top: 1px solid rgba(255,255,255,0.4); margin-top: 48px; padding-top: 56px;
@@ -129,7 +129,7 @@ h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 500; let
 @media (max-width: 640px) {
   .container, .header-inner { padding-left: 16px; padding-right: 16px; }
   .header-inner { height: 72px; }
-  .header-logo { height: 56px; }
+  .header-logo { height: 40px; }
   .header-nav { display: none; }
   .hero-tag { left: 16px; right: 16px; bottom: 16px; justify-content: space-between; gap: 16px; padding: 16px 20px; font-size: 1.05rem; }
   .section { padding: 72px 0; }

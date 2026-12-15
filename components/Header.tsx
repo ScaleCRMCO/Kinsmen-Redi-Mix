@@ -28,10 +28,10 @@ export default function Header() {
       <div className="header-inner">
         <a href="/" aria-label="Kinsmen Redi Mix home">
           <Image
-            src={solid ? "/logo-dark.svg" : "/logo.svg"}
+            src={solid ? "/krm-logo-dark.svg" : "/krm-logo-white.svg"}
             alt="Kinsmen Redi Mix"
-            width={120}
-            height={90}
+            width={750}
+            height={251}
             priority
             className="header-logo"
           />
