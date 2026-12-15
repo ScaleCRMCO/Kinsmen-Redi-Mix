@@ -322,21 +322,6 @@ export default function Home() {
 
         <section id="kinsmen-family" className="section family">
           <div className="container">
-            <a
-              href={SISTER_SITE}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="family-logo"
-              aria-label="Visit Kinsmen Consulting Ltd."
-            >
-              <Image
-                src="/kinsmen-consulting-logo.jpg"
-                alt="Kinsmen Consulting Limited"
-                width={2000}
-                height={664}
-                sizes="360px"
-              />
-            </a>
             <div className="split family-split">
               <h2 className="section-title">Two Companies, One Kinsmen Standard</h2>
               <div className="lead-text">
@@ -353,6 +338,14 @@ export default function Home() {
             </div>
             <div className="companies">
               <div className="company">
+                <div className="company-logo">
+                  <Image
+                    src="/kinsmen-redi-mix-logo-family.svg"
+                    alt="Kinsmen Redi Mix Ltd."
+                    width={840}
+                    height={193}
+                  />
+                </div>
                 <h3>Kinsmen Redi Mix Ltd.</h3>
                 <p>
                   We specialize in ready-mix concrete production, mobile batching, and
@@ -364,6 +357,20 @@ export default function Home() {
                 </a>
               </div>
               <div className="company">
+                <a
+                  href={SISTER_SITE}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="company-logo"
+                  aria-label="Visit Kinsmen Consulting Ltd."
+                >
+                  <Image
+                    src="/kinsmen-consulting-logo-wide.jpg"
+                    alt="Kinsmen Consulting Ltd."
+                    width={1765}
+                    height={312}
+                  />
+                </a>
                 <h3>Kinsmen Consulting Ltd.</h3>
                 <p>
                   Specializing in concrete construction, excavation, site preparation,
