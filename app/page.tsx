@@ -340,7 +340,7 @@ export default function Home() {
               <div className="company">
                 <div className="company-logo">
                   <Image
-                    src="/krm-logo-white.svg"
+                    src="/kinsmen-redi-mix-logo-white.svg"
                     alt="Kinsmen Redi Mix Ltd."
                     width={750}
                     height={251}
@@ -405,7 +405,7 @@ export default function Home() {
       <footer id="contact" className="footer">
         <div className="container">
           <a href="/" aria-label="Kinsmen Redi Mix home" className="footer-logo-link">
-            <Image src="/krm-logo-white.svg" alt="Kinsmen Redi Mix" width={750} height={251} className="footer-logo" />
+            <Image src="/kinsmen-redi-mix-logo-white.svg" alt="Kinsmen Redi Mix" width={750} height={251} className="footer-logo" />
           </a>
           <div className="footer-grid">
             <div>

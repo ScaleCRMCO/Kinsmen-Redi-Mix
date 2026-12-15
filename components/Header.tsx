@@ -28,7 +28,7 @@ export default function Header() {
       <div className="header-inner">
         <a href="/" aria-label="Kinsmen Redi Mix home">
           <Image
-            src={solid ? "/krm-logo-dark.svg" : "/krm-logo-white.svg"}
+            src={solid ? "/kinsmen-redi-mix-logo-dark.svg" : "/kinsmen-redi-mix-logo-white.svg"}
             alt="Kinsmen Redi Mix"
             width={750}
             height={251}
