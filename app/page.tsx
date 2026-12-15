@@ -341,32 +341,44 @@ export default function Home() {
               <h2 className="section-title">Two Companies, One Kinsmen Standard</h2>
               <div className="lead-text">
                 <p>
-                  Kinsmen Redi Mix Ltd. and our sister company, Kinsmen Consulting Ltd., work
-                  together to deliver complete concrete services for commercial and
-                  residential projects.
+                  Kinsmen Redi Mix Ltd. and Kinsmen Consulting Ltd. are sister companies
+                  built on decades of shared experience in Alberta&apos;s concrete
+                  industry.
                 </p>
                 <p className="quote">
-                  Kinsmen Redi Mix supplies the concrete. Kinsmen Consulting places and
-                  finishes it, from commercial foundations and industrial slabs to
-                  driveways and backyard projects. One family, one point of contact, from
-                  batch to finished pour.
+                  Each company focuses on a distinct stage of the construction process,
+                  providing specialized expertise in concrete supply and construction.
                 </p>
               </div>
             </div>
-            <ul className="rows family-rows">
-              <li>
-                <a href="#contact">
-                  <span>Concrete Supply <small>Kinsmen Redi Mix</small></span>
-                  <Arrow />
+            <div className="companies">
+              <div className="company">
+                <h3>Kinsmen Redi Mix Ltd.</h3>
+                <p>
+                  We specialize in ready-mix concrete production, mobile batching, and
+                  concrete delivery for residential, commercial, industrial, and remote
+                  projects.
+                </p>
+                <a href="#contact" className="link-arrow">
+                  Get a Quote <Arrow />
                 </a>
-              </li>
-              <li>
-                <a href={SISTER_SITE} target="_blank" rel="noopener noreferrer">
-                  <span>Placing &amp; Finishing <small>Kinsmen Consulting</small></span>
-                  <Arrow />
+              </div>
+              <div className="company">
+                <h3>Kinsmen Consulting Ltd.</h3>
+                <p>
+                  Specializing in concrete construction, excavation, site preparation,
+                  concrete placement and finishing for residential and commercial
+                  developments.
+                </p>
+                <a href={SISTER_SITE} target="_blank" rel="noopener noreferrer" className="link-arrow">
+                  Visit Kinsmen Consulting <Arrow />
                 </a>
-              </li>
-            </ul>
+              </div>
+            </div>
+            <p className="companies-close">
+              Our combined experience allows us to understand the requirements of concrete
+              projects from initial production to the finished surface.
+            </p>
             <div className="community">
               <p className="eyebrow">Community &amp; Diversity</p>
               <p>

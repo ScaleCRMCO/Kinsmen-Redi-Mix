@@ -177,13 +177,10 @@ h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 500; let
 .family-logo img { width: 360px; max-width: 100%; height: auto; }
 .family .lead-text p { color: var(--white); }
 .family .lead-text .quote { color: rgba(255,255,255,0.65); }
-.family-rows { margin-top: 64px; }
-.family-rows a:hover { color: var(--red); }
 @media (max-width: 900px) {
   .founder { grid-template-columns: 1fr; gap: 32px; }
   .founder-photo { max-width: 420px; }
 }
-.family-rows small { display: block; font-size: 0.95rem; color: rgba(255,255,255,0.6); margin-top: 4px; }
 
 /* Why KRM */
 .why-heading { font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 400; margin-bottom: 2.5rem; }
@@ -206,3 +203,9 @@ h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 500; let
 .community a { color: var(--white); border-bottom: 1px solid var(--red); }
 .community a:hover { color: var(--red); }
 @media (max-width: 640px) { .hero-content { padding-top: 13vh; } }
+.companies { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 72px; }
+.company { border-top: 2px solid var(--red); padding-top: 28px; }
+.company h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 1rem; }
+.company p { color: rgba(255,255,255,0.75); font-size: 1.1rem; line-height: 1.7; margin-bottom: 1.5rem; }
+.companies-close { margin-top: 64px; font-size: clamp(1.2rem, 1.8vw, 1.5rem); line-height: 1.5; max-width: 820px; }
+@media (max-width: 900px) { .companies { grid-template-columns: 1fr; gap: 40px; } }
